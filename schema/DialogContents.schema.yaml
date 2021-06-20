@@ -1,0 +1,5 @@
+$import:
+  DialogContent: DialogContent
+内容 / contents:
+  $array:
+    $ref: DialogContent.Content

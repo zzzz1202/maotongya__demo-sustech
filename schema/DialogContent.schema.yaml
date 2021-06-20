@@ -1,0 +1,86 @@
+$import:
+  SimpleStmt: SimpleStmt
+$define:
+  Figures:
+    人物简介 / Figures:
+      $array:
+        链接 / avatar: uri
+        姓名 / name: string
+        标题 / title: string
+        简介 / summary: string
+        详情 / details: string
+  Utterance:
+    发言 / Utterance:
+      谁 / name: string
+      说 / messages:
+        $array: string
+  Image:
+    图片 / Image:
+      姓名? / name: string
+      地址 / url: uri
+  Quotation:
+    引用 / Quotation:
+      文本 / text: string
+      作者? / by: string
+      出处? / from: string
+  CodeBlock:
+    代码块 / CodeBlock:
+      语言 / lang: string
+      代码 / code: string
+  TextInput:
+    文本输入 / TextInput:
+      input?: string
+      placeholder?: string
+  RedioInput:
+    单选 / RedioInput:
+      自动输入? / autoInput: string
+      input?: string
+      选项 / options:
+        $array: string
+  RadioInput:
+    单选 / RadioInput:
+      自动输入? / autoInput: string
+      input?: string
+      选项 / options:
+        $array: string
+  CheckboxInput:
+    多选 / CheckboxInput:
+      input?:
+        $array: string
+      选项 / options:
+        $array: string
+  Iframe:
+    内嵌 / Iframe:
+      链接 / url: uri
+  (match):
+    匹配 / (match):
+      $array:
+        模式 / pattern: any
+        内容 / contents:
+          $array:
+            $ref: Content
+  Confetti:
+    撒花 / Confetti:
+      $union:
+        - null
+        - occured?: boolean
+  Headline:
+    大纲 / Headline:
+      标题 / title: string
+      等级 / level: number
+  Content:
+    $union:
+      - $ref: Utterance
+      - $ref: Image
+      - $ref: Quotation
+      - $ref: Figures
+      - $ref: CodeBlock
+      - $ref: TextInput
+      - $ref: RedioInput
+      - $ref: RadioInput
+      - $ref: CheckboxInput
+      - $ref: Iframe
+      - $ref: SimpleStmt.SimpleStmt
+      - $ref: (match)
+      - $ref: Confetti
+      - $ref: Headline

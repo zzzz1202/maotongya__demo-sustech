@@ -1,0 +1,21 @@
+$define:
+  (call):
+    调用 / (call): string
+  (jump):
+    跳转 / (jump): string
+  (label):
+    标签 / (label): string
+  (goto):
+    转到 / (goto): string
+  (set):
+    (set): string
+  (get):
+    (get): string
+  SimpleStmt:
+    $union:
+      - $ref: (call)
+      - $ref: (jump)
+      - $ref: (label)
+      - $ref: (goto)
+      - $ref: (set)
+      - $ref: (get)

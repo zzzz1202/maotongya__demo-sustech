@@ -1,0 +1,6 @@
+$import:
+  SceneContent: SceneContent
+目录 / Scene:
+  内容 / contents:
+    $array:
+      $ref: SceneContent#Content

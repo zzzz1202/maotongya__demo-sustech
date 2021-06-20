@@ -1,0 +1,40 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 技术市场导入
+
+  内容:
+    - 图文:
+        图片: https://static.cleword.cn/images/LopyzmSQY4YM2na_kPaUe.png
+        文本: |
+          ## 欢迎来到
+          ## 「技术经纪人」在线课堂！
+          ### Hi! Future Technology Broker！
+          <点击屏幕进入下一页>
+
+    - 图文:
+        图片: https://res.pandateacher.com/AMFW9HBF1624006893416.png
+        文本: |
+          ## 技术经纪人是做什么的？
+          What is technology brokers?
+
+    - 图文:
+        图片: https://res.pandateacher.com/5426B5AO1624006892133.png
+        文本: |
+          ## 可以学到什么东西？
+          What can you learn?
+
+    - 图文:
+        图片: https://res.pandateacher.com/E7UNOM441624006893428.png
+        文本: |
+          ## 可以从培训中获得什么？
+          What can you get from the training?
+
+    - 文本: |
+          # 马上为你揭晓~
+
+          
+    - 跳转: 课程介绍
+    
+    
+    

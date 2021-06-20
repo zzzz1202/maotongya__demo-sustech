@@ -1,0 +1,19 @@
+$import:
+  DialogContent: DialogContent
+对话 / Dialog:
+  标题? / title: string
+  人物列表 / characters:
+    $array:
+      姓名 / name: string
+      地址 / avatar: uri
+      方向? / direction:
+        $enum:
+          - left
+          - right
+  大纲列表? / headlines:
+    $array:
+      标题 / title: string
+      等级 / level: number
+  内容 / contents:
+    $array:
+      $ref: DialogContent.Content

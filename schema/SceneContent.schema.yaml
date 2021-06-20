@@ -1,0 +1,22 @@
+$import:
+  SimpleStmt: SimpleStmt
+$define:
+  TableOfContents:
+    课程列表 / TableOfContents:
+      标题? / title: string
+      章节 / chapters:
+        $array:
+          标题 / title: string
+          简述? / description: string
+  (match):
+    匹配 / (match):
+      $array:
+        模式 / pattern: any
+        内容 / contents:
+          $array:
+            $ref: Content
+  Content:
+    $union:
+      - $ref: TableOfContents
+      - $ref: SimpleStmt.SimpleStmt
+      - $ref: (match)

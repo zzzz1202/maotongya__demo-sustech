@@ -1,0 +1,6 @@
+$import:
+  RainbowContent: RainbowContent
+Rainbow:
+  contents:
+    $array:
+      $ref: RainbowContent.Content

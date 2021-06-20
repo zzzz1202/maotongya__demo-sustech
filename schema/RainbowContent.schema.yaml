@@ -1,0 +1,17 @@
+$import:
+  SimpleStmt: SimpleStmt
+$define:
+  Color:
+    Color: string
+  (match):
+    (match):
+      $array:
+        pattern: any
+        contents:
+          $array:
+            $ref: Content
+  Content:
+    $union:
+      - $ref: Color
+      - $ref: SimpleStmt.SimpleStmt
+      - $ref: (match)
